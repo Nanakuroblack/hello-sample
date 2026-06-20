@@ -8,4 +8,4 @@ A tiny sample project for practicing pull requests.
 python greet.py
 ```
 
-It prints a greeting mesage to the console.
+It prints a greeting message to the console.
